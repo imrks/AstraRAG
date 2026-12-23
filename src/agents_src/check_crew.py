@@ -9,7 +9,7 @@ from src.agents_src.crew import qa_crew
 # }
 
 input_data = {
-    "user_query": "Explain about Evolution and Ecosystem",
+    "user_query": "What is 2+2?",
     "chat_history": {}
 }
 
